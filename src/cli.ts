@@ -22,7 +22,8 @@ const config: Config = {
     wiki_page:
       'https://listdata.thelist.tas.gov.au/opendata/#ds_LIST_Transport_Segments',
     license_waiver_url: 'https://osm.wiki/Contributors#Tasmania',
-    // image: 'https://upload.wikimedia.org/wikipedia/commons/7/7a/Disused_Bucketway_Murchison_Highway_Rosebery.JPG',
+    image_url:
+      'https://upload.wikimedia.org/wikipedia/commons/7/7a/Disused_Bucketway_Murchison_Highway_Rosebery.JPG',
   },
   source_data: {
     type: 'file',
